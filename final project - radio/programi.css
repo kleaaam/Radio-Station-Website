@@ -1,0 +1,187 @@
+/* HERO */
+.program-hero{
+    padding:80px 60px;
+    background:#f7f7f7;
+    text-align:center;
+}
+
+.program-hero h1{
+    font-size:40px;
+    color:rgb(0,67,155);
+    margin-bottom:10px;
+}
+
+.program-hero p{
+    color:#555;
+    font-size:18px;
+}
+
+/* PROGRAM SCHEDULE */
+.program-schedule{
+    padding:60px;
+    background:#fff;
+}
+
+.program-schedule h2{
+    margin-bottom:40px;
+    font-size:32px;
+    color:rgb(0,67,155);
+    text-align:center;
+}
+
+/* GRID */
+.schedule-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* CARDS */
+.program-card{
+    padding:25px;
+    border-radius:10px;
+    color:white;
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+
+/* Hover efekt */
+.program-card:hover{
+    transform:translateY(-5px);
+}
+
+/* Orari */
+.program-card .time{
+    font-weight:600;
+    font-size:14px;
+    display:block;
+    margin-bottom:10px;
+    color:white
+}
+/* 
+/* Ngjyrat sipas llojit (mund ti shtosh klasat news, music, game në HTML) */
+.program-card:nth-child(odd){
+    background:rgb(0, 40, 92); /* blu për lajme dhe emisione informative */
+}
+
+.program-card:nth-child(even){
+    background:rgb(0, 40, 92); /* portokalli për muzikë dhe marketing */
+} */
+
+/* Titulli dhe tekst */
+.program-card h3{
+    margin:10px 0;
+    font-size:18px;
+}
+
+.program-card p{
+    font-size:14px;
+    line-height:1.5;
+}
+
+.listen-live-container{
+    text-align:center; /* vendos butonin në qendër */
+    margin:10px 0;
+    margin-bottom: 50px;
+}
+
+.listen-live-btn{
+    display:inline-block;
+    background: rgb(0, 40, 92);
+    color:white;
+    padding:15px 35px;
+    border-radius:25px;
+    font-size:18px;
+    font-weight:600;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.listen-live-btn:hover{
+    background: rgb(0,88,204);
+    
+}
+
+/* Interactive Section */
+.program-interactive{
+    background:#f7f7f7;
+    padding:60px 20px;
+    text-align:center;
+}
+
+.program-interactive h2{
+    font-size:32px;
+    color:rgb(0,67,155);
+    margin-bottom:10px;
+}
+
+.program-interactive p{
+    color:#555;
+    font-size:16px;
+    margin-bottom:40px;
+}
+
+/* Forms container */
+.interactive-forms{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+/* Individual form */
+.interactive-form{
+    background:white;
+    padding:35px 30px;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+    width:400px; /* më e gjerë */
+    text-align:left;
+}
+
+.interactive-form h3{
+    color:rgb(0,67,155);
+    margin-bottom:5px;
+}
+
+/* Ora e programit */
+.interactive-form .program-time{
+    display:block;
+    color:#555;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+/* Input dhe button */
+.interactive-form input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:14px;
+}
+
+.interactive-form button{
+    width:100%;
+    background:rgb(0,67,155);
+    color:white;
+    padding:12px 0;
+    border:none;
+    border-radius:25px;
+    font-weight:600;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.interactive-form button:hover{
+    background:rgb(0,90,180);
+}
+
+/* Mobile responsiveness */
+@media screen and (max-width:900px){
+    .interactive-form{
+        width:90%;
+    }
+}

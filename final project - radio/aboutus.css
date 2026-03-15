@@ -1,0 +1,174 @@
+/* HERO */
+
+.about-hero{
+    height:300px;
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1600");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding-left:60px;
+}
+
+.about-hero h1{
+    color:white;
+    font-size:42px;
+}
+
+.about-hero p{
+    color:white;
+    font-size:18px;
+}
+
+
+/* ABOUT SECTION */
+
+.about-section{
+    padding:80px 60px;
+}
+
+.about-container{
+    display:flex;
+    gap:80px;
+    align-items:flex-start;
+}
+
+.about-text{
+    max-width:650px;
+}
+
+.about-text h2{
+    margin-bottom:20px;
+}
+
+.about-text p{
+    line-height:1.7;
+    margin-bottom:15px;
+}
+
+.about-image img{
+    width:250px;
+    height: 240px;
+    margin-left: 100px;
+}
+
+
+/* HIGHLIGHTS */
+
+.about-highlights{
+    display:flex;
+    gap:40px;
+    padding:60px;
+    background:#f7f7f7;
+}
+
+.highlight{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.05);
+}
+
+.highlight h3{
+    color:rgb(0,67,155);
+}
+
+#lastcard p{
+    width: 350px
+}
+
+/* STORY */
+
+.about-story{
+    padding:80px 60px;
+    
+}
+
+.about-story h2{
+    margin-bottom:20px;
+}
+
+.about-story p{
+    margin-bottom:15px;
+    line-height:1.7;
+}
+
+
+
+#img-2 img{
+    width:400px;
+    border-radius:10px;
+}
+
+/* STATS */
+
+.about-stats{
+    display:flex;
+    justify-content: space-evenly;
+    gap:60px;
+    padding:60px;
+    background:#f7f7f7;
+}
+
+.stat h3{
+    color:rgb(0,67,155);
+    font-size:34px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.stat p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* TEAM SECTION */
+
+.team{
+    padding:80px 60px;
+}
+
+.team h2{
+    font-size:32px;
+    margin-bottom:55px;
+    text-align: center;
+}
+
+.team-container{
+    display:flex;
+    justify-content: space-evenly;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.team-member{
+    width:220px;
+    background:#f7f7f7;
+    border-radius:10px;
+    overflow:hidden;
+    text-align:center;
+    padding-bottom:20px;
+    transition:0.3s;
+}
+
+.team-member img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.team-member h3{
+    margin-top:15px;
+}
+
+.team-member p{
+    color:#555;
+    font-size:14px;
+}
+
+.team-member:hover{
+    transform:translateY(-6px);
+}

@@ -1,0 +1,229 @@
+/* ======================
+   ON AIR HERO / PLAYER
+====================== */
+.onair-hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 60px;
+  justify-content: center;
+  align-items: flex-start; /* mos i shty mesazhet */
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://wpcdn.web.wsu.edu/news/uploads/sites/2797/on-air-sign-1024x676.jpg') center/cover no-repeat;
+  color: white;
+}
+
+/* PLAYER BOX */
+.player-box {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 12px;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.player-box img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  flex-shrink: 0;
+}
+
+.song-info h3 {
+  margin-bottom: 5px;
+}
+
+.waveform {
+  display: flex;
+  gap: 3px;
+  margin-top: 10px;
+  height: 40px;        /* fikson gjatësinë */
+  overflow: hidden;    /* mos e le div-in të zgjerohet */
+}
+
+.waveform span {
+  display: block;
+  width: 5px;
+  height: 20px;
+  background: #ffdd00;
+  animation: wave 1s infinite;
+}
+
+.waveform span:nth-child(2) { animation-delay: 0.1s; }
+.waveform span:nth-child(3) { animation-delay: 0.2s; }
+.waveform span:nth-child(4) { animation-delay: 0.3s; }
+
+@keyframes wave {
+  0%, 100% { height: 20px; }
+  50% { height: 40px; }
+}
+
+/* LIVE MESSAGES */
+.live-messages {
+  background: #000d58;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 400px;
+  max-height: 500px;   /* mos bëhet e gjatë */
+  overflow-y: auto;    /* scroll nëse ka shumë mesazhe */
+  flex-shrink: 0;
+}
+
+.live-messages h3 {
+  margin-bottom: 10px;
+}
+
+.live-messages ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.live-messages li {
+  background: #fff;
+  color: #383838;
+  margin-bottom: 5px;
+  padding: 8px;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.live-messages form {
+  display: flex;
+  gap: 5px;
+}
+
+.live-messages input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.live-messages button {
+  padding: 8px 12px;
+  border: none;
+  background: #003f9b;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* PROGRAM CARDS */
+.program-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.program-card {
+  background: #003f9b;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.program-card:hover {
+  transform: translateY(-5px);
+  background: #ffffff;
+  border: 1px solid rgb(0, 37, 139);
+  color: #003f9b;
+  cursor: pointer;
+}
+
+/* FOOTER STYLES */
+footer {
+  background: #001545;
+  color: white;
+  padding: 40px 20px;
+}
+
+footer h3 {
+  margin-bottom: 15px;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+footer .footer-main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+footer .footer-column {
+  flex: 1 1 250px;
+}
+
+footer .social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+footer .social-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: white;
+}
+
+footer .social-item img {
+  width: 20px;
+  height: 20px;
+}
+
+footer input[type="email"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: none;
+}
+
+footer button {
+  margin-top: 5px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #ffdd00;
+  color: #003f9b;
+  font-weight: bold;
+}
+
+footer .footer-bottom {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #ccc;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 800px) {
+  .onair-hero {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .player-box,
+  .live-messages {
+    width: 100%;
+    max-width: none;
+  }
+
+  .program-cards {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}

@@ -1,0 +1,188 @@
+/* HERO */
+
+.openmic-hero{
+
+height:300px;
+
+background:
+linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=1600");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+
+padding-left:60px;
+
+color:white;
+
+}
+
+.openmic-hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.openmic-hero p{
+max-width:640px;
+font-size:18px;
+}
+
+
+
+/* ABOUT */
+
+.about-show{
+
+padding:80px 20px;
+
+max-width:640px;
+
+margin:0 auto;
+
+text-align:justify;
+
+line-height:1.8;
+
+}
+
+.about-show h2{
+    text-align: center;
+}
+
+
+
+/* DISCUSSIONS */
+
+.discussions{
+
+padding:80px 60px;
+
+background:#f7f7f7;
+
+}
+
+.discussions h2{
+
+text-align:center;
+
+margin-bottom:40px;
+
+color:rgb(0,67,155);
+
+}
+
+
+
+/* GRID */
+
+.discussions-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+}
+
+
+
+/* CARD */
+
+.discussion-card{
+
+background:white;
+
+border-radius:10px;
+
+overflow:hidden;
+
+box-shadow:0 10px 20px rgba(0,0,0,0.08);
+
+transition:0.3s;
+
+display:flex;
+flex-direction:column;
+
+}
+
+.discussion-card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 30px rgba(0,0,0,0.15);
+
+}
+
+.discussion-card img{
+
+width:100%;
+height:180px;
+
+object-fit:cover;
+
+}
+
+.discussion-card h3{
+
+margin:20px;
+
+font-size:18px;
+
+}
+
+.discussion-card p{
+
+margin:0 20px 10px 20px;
+
+font-size:14px;
+
+color:#555;
+
+}
+
+.discussion-date{
+
+margin:0 20px 15px 20px;
+
+font-size:12px;
+
+color:#888;
+
+}
+
+
+
+/* BUTTON */
+
+.read-more{
+
+margin:0 20px 25px 20px;
+
+padding:8px 16px;
+
+background:rgb(0,67,155);
+
+color:white;
+
+text-decoration:none;
+
+border-radius:6px;
+
+font-size:14px;
+
+width:fit-content;
+
+transition:0.25s;
+
+}
+
+.read-more:hover{
+
+background:rgb(0,50,120);
+
+}
